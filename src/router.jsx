@@ -5,6 +5,7 @@ import Dashboard from "./pages/Dashboard";
 import AuthLayout from "./layouts/AuthLayout";
 import AppLayout from "./layouts/MainLayout";
 import ProtectedRoute from "./components/ProtectedRoute";
+import AccountsList from "./components/accounts/AccountsList";
 
 const router = createBrowserRouter([
   {
@@ -22,6 +23,7 @@ const router = createBrowserRouter([
     ),
     children: [
       { path: "/dashboard", element: <Dashboard /> },
+      { path: "/accounts", element: <AccountsList /> },
       // kasnije ovde dodamo accounts i transactions
     ],
   },

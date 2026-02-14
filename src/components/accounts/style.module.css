@@ -85,3 +85,193 @@
   outline: 2px solid #3b82f6;
   outline-offset: 2px;
 }
+
+/* ——— Accounts list page (finance system style) ——— */
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+.header {
+  margin-bottom: 1.75rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.section {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  margin: 0 0 1rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.summaryCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+  border-radius: 10px;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.summaryLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.summaryValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.summaryValue.positive {
+  color: #34d399;
+}
+
+.summaryValue.negative {
+  color: #f87171;
+}
+
+/* Bar chart */
+.chartWrap {
+  margin-bottom: 1.5rem;
+}
+
+.chartTitle {
+  margin: 0 0 1rem 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.chartBars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chartRow {
+  display: grid;
+  grid-template-columns: 120px 1fr 80px;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chartLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chartBarTrack {
+  height: 24px;
+  background: #f3f4f6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.chartBarFill {
+  height: 100%;
+  min-width: 4px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+  transition: width 0.2s ease;
+}
+
+.chartBarFill.negative {
+  background: linear-gradient(90deg, #f87171 0%, #ef4444 100%);
+}
+
+.chartValue {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  text-align: right;
+}
+
+.chartValue.negative {
+  color: #dc2626;
+}
+
+/* Accounts list */
+.accountsList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.accountsList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  color: #1f2937;
+  font-size: 0.9375rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.accountsList li:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.accountName {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.accountBalance {
+  font-weight: 600;
+  color: #059669;
+}
+
+.accountBalance.negative {
+  color: #dc2626;
+}
+
+.loading {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9375rem;
+}
+
+.empty {
+  padding: 1.5rem;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9375rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px dashed #d1d5db;
+}

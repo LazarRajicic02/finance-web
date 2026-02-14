@@ -37,9 +37,14 @@ function Login() {
 
   return (
     <div className={style.page}>
-      <h1 className={style.brand}>
-        <span className={style.brandAccent}>Finance</span> Management
-      </h1>
+      <div className={style.brandBlock}>
+        <h1 className={style.brand}>
+          <span className={style.brandAccent}>Finance</span> Management
+        </h1>
+        <p className={style.tagline}>
+          Track accounts and spending in one place.
+        </p>
+      </div>
       <div className={style.card}>
         <h1 className={style.title}>Log in</h1>
         {error && <p className={style.error}>{error}</p>}

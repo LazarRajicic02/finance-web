@@ -1,16 +1,14 @@
-import {Navigate} from 'react-router-dom'
-import { useAuth } from '../../context/AuthContext'
+import { Navigate } from "react-router-dom";
+import { useAuth } from "../../context/AuthContext";
 
-function ProtectedRoute({children}){
-    const {isAuthenticated,loading} = useAuth()
-    console.log(isAuthenticated)
-    if(loading){
-        return <div>Loading...</div>
-    }
-    console.log(isAuthenticated)
-    if(!isAuthenticated){
-        return <Navigate  to='/' replace/>
-    }
-    return children
+function ProtectedRoute({ children }) {
+  const { isAuthenticated, loading } = useAuth();
+  if (loading) {
+    return <div>Loading...</div>;
+  }
+  if (!isAuthenticated) {
+    return <Navigate to="/" replace />;
+  }
+  return children;
 }
-export default ProtectedRoute
+export default ProtectedRoute;
